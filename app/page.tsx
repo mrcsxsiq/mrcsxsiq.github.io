@@ -31,7 +31,7 @@ export default function Home() {
             className="text-gray-400 hover:text-white transition-colors duration-200"
             aria-label="X"
           >
-            <FaXTwitter size={24} />
+            <FaXTwitter size={16} />
           </a>
           <a
             href="https://github.com/mrcsxsiq"
@@ -40,7 +40,7 @@ export default function Home() {
             className="text-gray-400 hover:text-white transition-colors duration-200"
             aria-label="GitHub"
           >
-            <FaGithub size={24} />
+            <FaGithub size={16} />
           </a>
           <a
             href="https://linkedin.com/in/mrcsxsiq"
@@ -49,7 +49,7 @@ export default function Home() {
             className="text-gray-400 hover:text-white transition-colors duration-200"
             aria-label="LinkedIn"
           >
-            <FaLinkedin size={24} /> 
+            <FaLinkedin size={16} /> 
           </a>
           <a
             href="https://medium.com/@mrcsxsiq"
@@ -58,7 +58,7 @@ export default function Home() {
             className="text-gray-400 hover:text-white transition-colors duration-200"
             aria-label="Medium"
           >
-            <FaMedium size={24} />
+            <FaMedium size={16} />
           </a>
           <a
             href="https://youtube.com/@mrcsxsiq"
@@ -67,7 +67,7 @@ export default function Home() {
             className="text-gray-400 hover:text-white transition-colors duration-200"
             aria-label="YouTube"
           >
-            <FaYoutube size={24} />
+            <FaYoutube size={16} />
           </a>
         </div>
       </div>
